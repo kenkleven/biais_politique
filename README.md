@@ -11,8 +11,8 @@ Ce projet utilise un modèle de langage fine-tuné pour détecter le biais polit
 ## Installation
 1. Cloner le dépôt :
    ```bash
-   git clone <url_du_dépôt>
-   cd political_bias_detector
+   git clone https://github.com/kenkleven/biais_politique
+   cd biais_politique
    ```
 2. Installer les dépendances :
    ```bash
@@ -70,7 +70,7 @@ Ce projet utilise un modèle de langage fine-tuné pour détecter le biais polit
 - La reformulation neutre est basique et peut être améliorée avec un modèle de génération comme T5.
 
 ## Contact
-Pour toute question, contactez [votre_nom]@example.com.
+Pour toute question, contactez kenkleven50@gmail.com.
 ```
 
 ---
